@@ -11,7 +11,7 @@
 
 ## 🚀 Featured Projects
 - **[SentinelOps](https://github.com/BigMuscleSmoe/sentinelops)**: AI incident response agent on AWS that diagnoses CloudWatch alarms from metrics, logs, and deploy history, then opens a tested draft fix PR for a human to merge. 55 of 55 runs diagnosed correctly across 11 test incidents. **[Live demo](https://d3q5t2vp7iuc8.cloudfront.net/)** *Python, Strands Agents SDK, Bedrock AgentCore, Claude Haiku, Lambda, DynamoDB, Terraform, React 19*
-- **[RetireWise](https://github.com/BigMuscleSmoe/retirement-dashboard)**: Full-stack 401(k) retirement dashboard with JWT auth and role-based access. *Angular 19, Spring Boot 3, PostgreSQL, Docker*
+- **[RetireWise](https://github.com/BigMuscleSmoe/retirement-dashboard)**: Full-stack 401(k) retirement dashboard with JWT auth and role-based access. **[Live demo](https://retirement-web-production.up.railway.app/auth)** *Angular 19, Spring Boot 3, PostgreSQL, Docker*
 - **[URL Shortener](https://github.com/BigMuscleSmoe/url-shortener)**: REST API with Redis-cached redirects and click analytics. *Flask, PostgreSQL, Redis*
 - **[FITT](https://github.com/jmulyadi/FITT)**: AI fitness and nutrition tracker. I led the frontend for a 6-person team. *React, FastAPI, Supabase, Groq*
 - **[Core Language Interpreter](https://github.com/BigMuscleSmoe/core-language-interpreter)**: Tokenizer, recursive-descent parser, and executor for the Core language. *Java*
