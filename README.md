@@ -3,15 +3,14 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 🎓 B.S. in Computer Science and Engineering from Ohio State (Math minor), now pursuing an M.S. in Computer Science at Georgia Tech
+- 🎓 B.S. in Computer Science and Engineering from Ohio State (Math minor), now pursuing a master's in Computer Science
 - 💻 Full-stack developer who enjoys backend systems, APIs, and building on AWS
-- 🤖 Currently building **SentinelOps**, an AI agent that automates the first 15 minutes of on-call incident triage
 - 🔍 Open to software engineering roles
 - 🗣️ Fluent in English and Mandarin
 - 📫 Reach me at **zhang.st3ven1@gmail.com**
 
 ## 🚀 Featured Projects
-- **[SentinelOps](https://github.com/BigMuscleSmoe/sentinelops)**: Autonomous incident response agent that reads logs and opens fix PRs. *Python, Claude via Bedrock, Lambda, DynamoDB, Terraform, React 19*
+- **[SentinelOps](https://github.com/BigMuscleSmoe/sentinelops)**: AI incident response agent on AWS that diagnoses CloudWatch alarms from metrics, logs, and deploy history, then opens a tested draft fix PR for a human to merge. 55 of 55 runs diagnosed correctly across 11 test incidents. **[Live demo](https://d3q5t2vp7iuc8.cloudfront.net/)** *Python, Strands Agents SDK, Bedrock AgentCore, Claude Haiku, Lambda, DynamoDB, Terraform, React 19*
 - **[RetireWise](https://github.com/BigMuscleSmoe/retirement-dashboard)**: Full-stack 401(k) retirement dashboard with JWT auth and role-based access. *Angular 19, Spring Boot 3, PostgreSQL, Docker*
 - **[URL Shortener](https://github.com/BigMuscleSmoe/url-shortener)**: REST API with Redis-cached redirects and click analytics. *Flask, PostgreSQL, Redis*
 - **[FITT](https://github.com/jmulyadi/FITT)**: AI fitness and nutrition tracker. I led the frontend for a 6-person team. *React, FastAPI, Supabase, Groq*
